@@ -7,18 +7,21 @@ Personal Homebrew tap for native macOS utilities.
 | Cask | Description | Requirements |
 | :--- | :--- | :--- |
 | [`klean`](https://github.com/mryoshq/klean) | Lean, de-bloated macOS menu bar manager forked from Ice | macOS 14+ (Apple Silicon) |
+| [`quotabar`](https://github.com/mryoshq/quotabar) | Native macOS menu bar tracker for Claude Code and Google Antigravity quotas | macOS 14+ (Apple Silicon) |
 
 ## Install
 
 ```bash
 brew tap mryoshq/tap
 brew install --cask klean
+brew install --cask quotabar
 ```
 
 Or in one command:
 
 ```bash
 brew install --cask mryoshq/tap/klean
+brew install --cask mryoshq/tap/quotabar
 ```
 
 If Homebrew prompts about untrusted third-party taps, trust it first with `brew trust mryoshq/tap`.
@@ -26,8 +29,8 @@ If Homebrew prompts about untrusted third-party taps, trust it first with `brew 
 ## Upgrade & Uninstall
 
 ```bash
-brew upgrade --cask klean
-brew uninstall --cask klean
+brew upgrade --cask klean quotabar
+brew uninstall --cask klean quotabar
 ```
 
 ## Note on Gatekeeper
@@ -35,5 +38,5 @@ brew uninstall --cask klean
 Apps in this tap are open-source and ad-hoc signed. If macOS Gatekeeper flags first launch after installation:
 
 ```bash
-xattr -dr com.apple.quarantine /Applications/Klean.app
+xattr -dr com.apple.quarantine /Applications/Klean.app /Applications/QuotaBar.app
 ```
