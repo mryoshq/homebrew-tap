@@ -11,15 +11,17 @@ Personal Homebrew tap for native macOS utilities.
 ## Install
 
 ```bash
-brew install --cask mryoshq/tap/klean
-```
-
-Or tap once and install:
-
-```bash
 brew tap mryoshq/tap
 brew install --cask klean
 ```
+
+Or in one command:
+
+```bash
+brew install --cask mryoshq/tap/klean
+```
+
+If Homebrew prompts about untrusted third-party taps, trust it first with `brew trust mryoshq/tap`.
 
 ## Upgrade & Uninstall
 
