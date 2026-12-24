@@ -6,7 +6,7 @@ Personal Homebrew tap for native macOS utilities.
 
 | Cask | Description | Requirements |
 | :--- | :--- | :--- |
-| [`klean`](https://github.com/mryoshq/klean) | Lean, de-bloated macOS menu bar manager forked from Ice | macOS 14+ (Apple Silicon) |
+| [`klean`](https://github.com/mryoshq/klean) | Lean, native macOS menu bar manager with 3-tier controls and floating Klean Bar | macOS 14+ (Apple Silicon) |
 | [`quotabar`](https://github.com/mryoshq/quotabar) | Native macOS menu bar tracker for Claude Code and Google Antigravity quotas | macOS 14+ (Apple Silicon) |
 
 ## Install

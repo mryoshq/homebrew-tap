@@ -1,10 +1,10 @@
 cask "klean" do
-  version "1.0.2"
-  sha256 "ba6ffbc5635b5e9e79defc7f728577b36f3cb211b65ce1c629f21da749bd833e"
+  version "1.1.0"
+  sha256 "ed95cb71acd62ed570fb2c49c03ebe96b88ecad92202aaf7c4eba866f12f3133"
 
   url "https://github.com/mryoshq/klean/releases/download/v#{version}/Klean-#{version}-arm64.dmg"
   name "Klean"
-  desc "Lean, de-bloated macOS menu bar manager forked from Ice"
+  desc "Lean, native macOS menu bar manager with 3-tier controls and floating Klean Bar"
   homepage "https://github.com/mryoshq/klean"
 
   livecheck do
