@@ -1,6 +1,6 @@
 cask "quotabar" do
-  version "1.0.0"
-  sha256 "b92077f91de5a9cb218f5c92d9882baf75b0fbf0739d90cc94f3272f9c08c4c7"
+  version "1.0.1"
+  sha256 "0f51504b637bb06e04b2118154d70e9aebafc758fc96a6bf8808121b80ac759f"
 
   url "https://github.com/mryoshq/quotabar/releases/download/v#{version}/QuotaBar-#{version}-arm64.dmg"
   name "QuotaBar"
