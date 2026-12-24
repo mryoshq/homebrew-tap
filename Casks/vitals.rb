@@ -4,7 +4,7 @@ cask "vitals" do
 
   url "https://github.com/mryoshq/vitals/releases/download/v#{version}/Vitals-#{version}-arm64.dmg"
   name "Vitals"
-  desc "Lean, native macOS menu bar hardware monitor with active SMC fan control and curves"
+  desc "Menu bar hardware telemetry monitor with active SMC fan control and curves"
   homepage "https://github.com/mryoshq/vitals"
 
   livecheck do
@@ -12,8 +12,8 @@ cask "vitals" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "Vitals.app"
 
