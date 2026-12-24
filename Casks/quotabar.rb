@@ -1,6 +1,6 @@
 cask "quotabar" do
-  version "1.0.1"
-  sha256 "0f51504b637bb06e04b2118154d70e9aebafc758fc96a6bf8808121b80ac759f"
+  version "1.1.0"
+  sha256 "c5a6b83006800eda6650e94db6ecb2b55110acfb37bc5329ae804b638444fced"
 
   url "https://github.com/mryoshq/quotabar/releases/download/v#{version}/QuotaBar-#{version}-arm64.dmg"
   name "QuotaBar"
@@ -12,8 +12,8 @@ cask "quotabar" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "QuotaBar.app"
   binary "#{appdir}/QuotaBar.app/Contents/MacOS/quotabar-cli"
