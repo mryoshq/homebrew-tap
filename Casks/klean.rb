@@ -1,6 +1,6 @@
 cask "klean" do
-  version "1.0.1"
-  sha256 "480cefb8d3c9b4fe6f1a446baf04684924186749d71fc4d2270a5e0c2efb7ecd"
+  version "1.0.2"
+  sha256 "ba6ffbc5635b5e9e79defc7f728577b36f3cb211b65ce1c629f21da749bd833e"
 
   url "https://github.com/mryoshq/klean/releases/download/v#{version}/Klean-#{version}-arm64.dmg"
   name "Klean"
