@@ -1,6 +1,6 @@
 cask "vitals" do
-  version "1.1.0"
-  sha256 "cbb1ab2a4fb9448e489e1c9de41019b33e623fbe9905cad3b9838d0c8a1f3ad5"
+  version "1.2.0"
+  sha256 "d00c0726d345b27f14b4d830e9d0ce4f9444c1a2cef700671bdb74bed46f35cf"
 
   url "https://github.com/mryoshq/vitals/releases/download/v#{version}/Vitals-#{version}-arm64.dmg"
   name "Vitals"
