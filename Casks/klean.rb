@@ -1,6 +1,6 @@
 cask "klean" do
-  version "1.1.0"
-  sha256 "ed95cb71acd62ed570fb2c49c03ebe96b88ecad92202aaf7c4eba866f12f3133"
+  version "1.2.0"
+  sha256 "18aec4710af2afe404449279d03537cd11f91aac79951bdbd4a3cc6f751442ac"
 
   url "https://github.com/mryoshq/klean/releases/download/v#{version}/Klean-#{version}-arm64.dmg"
   name "Klean"
@@ -12,8 +12,8 @@ cask "klean" do
     strategy :github_latest
   end
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "Klean.app"
 
